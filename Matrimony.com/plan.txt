@@ -1,0 +1,17 @@
+matrimony/
+├── app/
+│   ├── main.py
+│   ├── models.py
+│   ├── schemas.py --
+│   ├── database.py
+│   └── crud.py
+├── requirements.txt
+├── Dockerfile
+└── docker-compose.yml
+
+mysql -h localhost -P 3306 -u user -p
+
+sanjayadhityaprofile@gmail.com
+vy6876t8gtv^^
+
+uvicorn app.main:app --host 0.0.0.0 --port 8001 --reload

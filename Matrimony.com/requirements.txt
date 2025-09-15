@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+psycopg2-binary
+python-dotenv
+pymysql
+cryptography
+pyjwt 
+bcrypt 
+python-multipart
+fastapi_utils
+redis
+typing-inspect
